@@ -1,0 +1,502 @@
+{
+  "entryBytes": 6130,
+  "rawStdout": 292494,
+  "totals": {
+    "orientation": {
+      "calls": 10,
+      "stdout": 58383,
+      "failed": 2
+    },
+    "design": {
+      "calls": 9,
+      "stdout": 60692,
+      "failed": 4
+    },
+    "vocabulary": {
+      "calls": 33,
+      "stdout": 132449,
+      "failed": 2
+    },
+    "other": {
+      "calls": 21,
+      "stdout": 40970,
+      "failed": 6
+    }
+  },
+  "stored": {
+    "gameworld": 1,
+    "layered": 1,
+    "map": 1
+  },
+  "calls": [
+    {
+      "command": "orient",
+      "status": 0,
+      "stdout": 5198,
+      "stderr": 0
+    },
+    {
+      "command": "call get_catalyst",
+      "status": 0,
+      "stdout": 12797,
+      "stderr": 52
+    },
+    {
+      "command": "help design_game",
+      "status": 0,
+      "stdout": 2794,
+      "stderr": 0
+    },
+    {
+      "command": "call get_catalyst",
+      "status": 1,
+      "stdout": 36,
+      "stderr": 55
+    },
+    {
+      "command": "call design_game",
+      "status": 0,
+      "stdout": 3490,
+      "stderr": 51
+    },
+    {
+      "command": "call get_game_vocab",
+      "card": "gameworld-guide",
+      "status": 0,
+      "stdout": 5185,
+      "stderr": 55
+    },
+    {
+      "command": "call get_game_vocab",
+      "card": "gameworld-rails",
+      "status": 0,
+      "stdout": 13100,
+      "stderr": 55
+    },
+    {
+      "command": "call get_game_vocab",
+      "card": "gameworld-studio",
+      "status": 0,
+      "stdout": 5020,
+      "stderr": 55
+    },
+    {
+      "command": "call get_game_vocab",
+      "card": "gameworld-actions",
+      "status": 0,
+      "stdout": 5004,
+      "stderr": 55
+    },
+    {
+      "command": "call get_game_vocab",
+      "card": "gameworld-intent",
+      "status": 0,
+      "stdout": 4122,
+      "stderr": 55
+    },
+    {
+      "command": "call get_game_vocab",
+      "card": "gameworld-world",
+      "status": 0,
+      "stdout": 6928,
+      "stderr": 55
+    },
+    {
+      "command": "call get_play_vocab",
+      "status": 0,
+      "stdout": 2682,
+      "stderr": 54
+    },
+    {
+      "command": "help export_game",
+      "status": 0,
+      "stdout": 2137,
+      "stderr": 0
+    },
+    {
+      "command": "call get_game_vocab",
+      "listed": 65,
+      "status": 0,
+      "stdout": 15244,
+      "stderr": 56
+    },
+    {
+      "command": "call get_game_vocab",
+      "card": "request",
+      "status": 0,
+      "stdout": 2383,
+      "stderr": 55
+    },
+    {
+      "command": "call get_game_vocab",
+      "card": "clock",
+      "status": 0,
+      "stdout": 1412,
+      "stderr": 55
+    },
+    {
+      "command": "call get_game_vocab",
+      "status": 1,
+      "stdout": 2519,
+      "stderr": 58
+    },
+    {
+      "command": "call get_game_vocab",
+      "card": "gameworld-brief",
+      "status": 0,
+      "stdout": 2968,
+      "stderr": 55
+    },
+    {
+      "command": "call get_game_vocab",
+      "status": 1,
+      "stdout": 2532,
+      "stderr": 58
+    },
+    {
+      "command": "call get_game_vocab",
+      "card": "gameworld-main-quest",
+      "status": 0,
+      "stdout": 4511,
+      "stderr": 55
+    },
+    {
+      "command": "call get_game_vocab",
+      "card": "deliver",
+      "status": 0,
+      "stdout": 3047,
+      "stderr": 55
+    },
+    {
+      "command": "call get_game_vocab",
+      "card": "cargo",
+      "status": 0,
+      "stdout": 1345,
+      "stderr": 55
+    },
+    {
+      "command": "call get_game_vocab",
+      "card": "win-when",
+      "status": 0,
+      "stdout": 2378,
+      "stderr": 55
+    },
+    {
+      "command": "call get_game_vocab",
+      "card": "mechanics-guide",
+      "status": 0,
+      "stdout": 4712,
+      "stderr": 55
+    },
+    {
+      "command": "call design_game",
+      "status": 1,
+      "stdout": 192,
+      "stderr": 55
+    },
+    {
+      "command": "call get_game_vocab",
+      "card": "shift",
+      "status": 0,
+      "stdout": 3980,
+      "stderr": 55
+    },
+    {
+      "command": "help update_sketch",
+      "status": 0,
+      "stdout": 4744,
+      "stderr": 0
+    },
+    {
+      "command": "help create_game",
+      "status": 0,
+      "stdout": 9370,
+      "stderr": 0
+    },
+    {
+      "command": "call design_game",
+      "status": 1,
+      "stdout": 393,
+      "stderr": 55
+    },
+    {
+      "command": "script",
+      "status": 1,
+      "stdout": 0,
+      "stderr": 757
+    },
+    {
+      "command": "call get_game_vocab",
+      "card": "trade",
+      "status": 0,
+      "stdout": 1485,
+      "stderr": 55
+    },
+    {
+      "command": "call design_game",
+      "status": 0,
+      "stdout": 14357,
+      "stderr": 335
+    },
+    {
+      "command": "call get_game_vocab",
+      "card": "typed-events",
+      "status": 0,
+      "stdout": 1990,
+      "stderr": 55
+    },
+    {
+      "command": "call get_game_vocab",
+      "card": "pins",
+      "status": 0,
+      "stdout": 1502,
+      "stderr": 55
+    },
+    {
+      "command": "script",
+      "status": 0,
+      "stdout": 116,
+      "stderr": 0
+    },
+    {
+      "command": "call get_game_vocab",
+      "card": "gameworld-looks",
+      "status": 0,
+      "stdout": 3685,
+      "stderr": 55
+    },
+    {
+      "command": "call get_game_vocab",
+      "card": "gameworld-motion",
+      "status": 0,
+      "stdout": 3766,
+      "stderr": 55
+    },
+    {
+      "command": "call get_game_vocab",
+      "card": "gameworld-feel",
+      "status": 0,
+      "stdout": 5035,
+      "stderr": 55
+    },
+    {
+      "command": "call design_game",
+      "status": 1,
+      "stdout": 327,
+      "stderr": 55
+    },
+    {
+      "command": "script",
+      "status": 0,
+      "stdout": 116,
+      "stderr": 0
+    },
+    {
+      "command": "script",
+      "status": 0,
+      "stdout": 122,
+      "stderr": 0
+    },
+    {
+      "command": "call get_play_vocab",
+      "status": 0,
+      "stdout": 18317,
+      "stderr": 54
+    },
+    {
+      "command": "call design_game",
+      "status": 0,
+      "stdout": 19677,
+      "stderr": 336
+    },
+    {
+      "command": "call get_play_vocab",
+      "status": 0,
+      "stdout": 18317,
+      "stderr": 55
+    },
+    {
+      "command": "call get_game_vocab",
+      "card": "gameworld-intent-story-adventure",
+      "status": 0,
+      "stdout": 1305,
+      "stderr": 55
+    },
+    {
+      "command": "help get_sketch",
+      "status": 2,
+      "stdout": 0,
+      "stderr": 74
+    },
+    {
+      "command": "script",
+      "status": 0,
+      "stdout": 116,
+      "stderr": 0
+    },
+    {
+      "command": "call get_game_vocab",
+      "card": "gameworld-qow",
+      "status": 0,
+      "stdout": 3077,
+      "stderr": 55
+    },
+    {
+      "command": "call get_game_vocab",
+      "card": "gameworld-flow",
+      "status": 0,
+      "stdout": 3936,
+      "stderr": 55
+    },
+    {
+      "command": "script",
+      "status": 0,
+      "stdout": 116,
+      "stderr": 0
+    },
+    {
+      "command": "call design_game",
+      "status": 0,
+      "stdout": 4191,
+      "stderr": 305
+    },
+    {
+      "command": "help forge_motion",
+      "status": 0,
+      "stdout": 12817,
+      "stderr": 0
+    },
+    {
+      "command": "script",
+      "status": 0,
+      "stdout": 116,
+      "stderr": 0
+    },
+    {
+      "command": "script",
+      "status": 0,
+      "stdout": 116,
+      "stderr": 0
+    },
+    {
+      "command": "script",
+      "status": 1,
+      "stdout": 0,
+      "stderr": 753
+    },
+    {
+      "command": "script",
+      "status": 0,
+      "stdout": 122,
+      "stderr": 0
+    },
+    {
+      "command": "call get_game_vocab",
+      "card": "gameworld-next",
+      "status": 0,
+      "stdout": 6045,
+      "stderr": 55
+    },
+    {
+      "command": "script",
+      "status": 0,
+      "stdout": 116,
+      "stderr": 0
+    },
+    {
+      "command": "call design_game",
+      "status": 0,
+      "stdout": 18065,
+      "stderr": 337
+    },
+    {
+      "command": "script",
+      "status": 0,
+      "stdout": 153,
+      "stderr": 0
+    },
+    {
+      "command": "call get_game_vocab",
+      "card": "slice-inventory",
+      "status": 0,
+      "stdout": 1542,
+      "stderr": 55
+    },
+    {
+      "command": "call get_game_vocab",
+      "card": "bag",
+      "status": 0,
+      "stdout": 2079,
+      "stderr": 55
+    },
+    {
+      "command": "call get_game_vocab",
+      "card": "fail-on-death",
+      "status": 0,
+      "stdout": 2316,
+      "stderr": 55
+    },
+    {
+      "command": "call get_game_vocab",
+      "card": "hud-readout",
+      "status": 0,
+      "stdout": 2968,
+      "stderr": 55
+    },
+    {
+      "command": "call get_game_vocab",
+      "card": "hud-guide",
+      "status": 0,
+      "stdout": 5328,
+      "stderr": 55
+    },
+    {
+      "command": "call update_sketch",
+      "status": 1,
+      "stdout": 136,
+      "stderr": 61
+    },
+    {
+      "command": "script",
+      "status": 1,
+      "stdout": 0,
+      "stderr": 752
+    },
+    {
+      "command": "help export_model",
+      "status": 0,
+      "stdout": 8490,
+      "stderr": 0
+    },
+    {
+      "command": "call update_sketch",
+      "status": null,
+      "stdout": 0,
+      "stderr": 0
+    },
+    {
+      "command": "script",
+      "status": 0,
+      "stdout": 157,
+      "stderr": 0
+    },
+    {
+      "command": "call export_model",
+      "status": null,
+      "stdout": 0,
+      "stderr": 0
+    },
+    {
+      "command": "call design_game",
+      "status": null,
+      "stdout": 0,
+      "stderr": 0
+    },
+    {
+      "command": "script",
+      "status": 0,
+      "stdout": 152,
+      "stderr": 0
+    }
+  ]
+}

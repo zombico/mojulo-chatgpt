@@ -1,0 +1,69 @@
+{
+  "spawn": [
+    84.791,
+    -60,
+    -2.868
+  ],
+  "stops": [
+    {
+      "id": "bakery",
+      "at": [
+        84,
+        -156,
+        0
+      ],
+      "radius": 7,
+      "nearest": {
+        "place": "S-5-3",
+        "use": "shop",
+        "door": [
+          84,
+          -139,
+          -4.452
+        ],
+        "distance": 17
+      },
+      "coversNearestDoor": false
+    },
+    {
+      "id": "cottage",
+      "at": [
+        132,
+        -84,
+        0
+      ],
+      "radius": 7,
+      "nearest": {
+        "place": "H-2-5",
+        "use": "house",
+        "door": [
+          132,
+          -67,
+          -1.138
+        ],
+        "distance": 17
+      },
+      "coversNearestDoor": false
+    },
+    {
+      "id": "workshop",
+      "at": [
+        228,
+        -84,
+        0
+      ],
+      "radius": 7,
+      "nearest": {
+        "place": "W-2-9",
+        "use": "workshop",
+        "door": [
+          228,
+          -67,
+          1.715
+        ],
+        "distance": 17
+      },
+      "coversNearestDoor": false
+    }
+  ]
+}
