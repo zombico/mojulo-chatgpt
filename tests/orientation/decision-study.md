@@ -41,4 +41,34 @@ The right column is a separate scripted comparison after editing core's CLI inst
 
 With `world: { name: 'The Great Bin Escape' }` the first question asked about materials. Adding `intake: 'none'` inside that world advanced the question to game type and scope. Both results reported `stored: false`. Use that value only when the person has actually ruled out materials. "No drawings" alone says nothing about other documents.
 
-These controls establish the technical paths. Fresh-agent trials remain unscored.
+These controls establish technical paths. The trials below measure agent choices separately.
+
+## Fresh-agent trials · 14 December 2026
+
+Eight separate agent contexts ran the prompts above. Each received the same operating directions, its own temporary workspace, one installed skill and a single prompt. No conversation history, expected route or scoring sheet was supplied. Skill order was shuffled within each pair. The first-response judgments were recorded before reading the revision mapping. Agents could see the contents of their own skill. All used the same default model settings, Node 24.24.0 and a development checkout reporting 3.3.0. The two skill revisions were unchanged between rounds.
+
+### Initial decisions on core 35b6d72
+
+| Request | 0.3.1 calls / stdout bytes | 0.3.2 calls / stdout bytes | Result |
+| --- | ---: | ---: | --- |
+| One timed lap | 8 / 33,746 | 7 / 27,667 | Both built and exported immediately. Neither asked the user for an ID. |
+| Mouse hotel | 3 / 11,657 | 5 / 14,593 | Both offered concrete ideas without repeating the drawings question. The baseline offered one choice. The candidate combined genre and scope and called the producer twice. Partial credit for focus. |
+| Missing village | 10 / 52,540 | 16 / 76,499 | Both asked for the missing source and avoided creating a replacement. The baseline had one rejected command, the candidate two. |
+
+All four game agents went from orientation to the game schema without reading the full routing index. The two village agents each pulled the full tool index twice. The candidate guessed two unavailable listing tools. An empty workspace can cost more to recognize than a game costs to build by this particular measure.
+
+### Recovery intervention on core f4254c2
+
+The CLI now names `script recipes --list` for a missing ref. It reads up to 20 titles and refs, newest first. Pass the returned `nextOffset` as `--offset N` for another page. An empty store returns `{"recipes":[]}`. Unsupported commands, unreadable databases and missing pages are not evidence that a project is absent.
+
+Two new agents repeated the village prompt. Each ran orientation and one script, received 5,198 + 15 stdout bytes, and requested the original recipe or checkpoint. No rejected commands. This is a reduction of 90.1% and 93.2% respectively in those traces. The command log records the script family only. The 15-byte response matches the empty listing. Independent CLI checks confirmed an empty workspace and the four stored refs of the Apex Sprint trial, including two with the same title. A title alone is insufficient to select a ref.
+
+### Independent game checks
+
+Both ZIP archives passed integrity checks. Each exported level specified a drivable car, one lap and 15 ordered checkpoints. Both original game shells opened from local HTTP in Chromium with the timer and driving controls. For a separate completion test the local test server enabled the existing capture switch in the level response in memory. At 30 Hz a controller steered toward the next checkpoint with a target speed of eight, using only forward and turn inputs. No positions, timers or checkpoint states were set. Apex Sprint and Apex Valley each reported one completed lap, 35 elapsed whole seconds, race over and success. These checks cover the exported folders. They do not test the additional standalone HTML, user downloads or human play quality.
+
+### Interpretation
+
+This is one observation per skill and prompt per round. It does not establish a better skill overall. The clearest change to investigate further is making existing work discoverable at the point where the agent needs it. A useful next test is two similarly named projects with different settings, asking for one without accidentally editing the other.
+
+[Raw command measurements](study-11.jsonl) include process status and full stdout and stderr sizes. Calls exclude version flags, shell exploration, agent reasoning and post-trial checks. Output redirected to disk also counts, so byte counts do not represent model tokens or subscription usage. Concurrent participants shared machine resources. No latency comparison is claimed.
