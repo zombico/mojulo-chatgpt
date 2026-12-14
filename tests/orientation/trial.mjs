@@ -31,7 +31,7 @@ if (r.error) throw r.error;
 const command = args.slice(0, ['help','call'].includes(args[0]) || args[0]?.startsWith('pack_') ? 2 : 1)
   .map(word => /^[a-zA-Z0-9_-]+$/.test(word) ? word : '[omitted]').join(' ');
 if (args[0] !== '--version') require('node:fs').appendFileSync(${JSON.stringify(join(workspace,'calls.jsonl'))},
-  JSON.stringify({ command, status: r.status, stdout: r.stdout.length, stderr: r.stderr.length,
+  JSON.stringify({ command, status: r.status, ...(r.signal ? { signal: r.signal } : {}), stdout: r.stdout.length, stderr: r.stderr.length,
     ms: Math.round(performance.now() - start) }) + '\\n');
 process.stdout.write(r.stdout);
 process.stderr.write(r.stderr);

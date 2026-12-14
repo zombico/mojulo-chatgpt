@@ -30,7 +30,7 @@ Use the launcher above for these commands. Check the local store before searchin
 
 1. Without a ref, use `script recipes --list` when available. Follow `--offset N` for a returned nextOffset. Match the whole title or the person's description. If multiple candidates remain and there is no distinguishing clue, ask which one before writing.
 2. Inspect a candidate with `script recipes --out <new-local-directory> --ref <ref>` and read its JSON. Repeat for other plausible refs when a clue depends on the contents. If the clue still leaves several matches, ask in plain language. If the command is unsupported, use the installed guidance. A failed lookup does not prove a project is missing.
-3. For a stored sketch, check `help update_sketch`. Patch only the requested fields on the original ref. Follow the owning tool for other recipe types. Read back into a fresh directory to verify the change and preserved settings. If the original is unavailable, request the recipe or checkpoint.
+3. For a stored sketch, check `help update_sketch`. Patch only the requested fields on the original ref. Follow the owning tool for other recipe types. Wait for the save process to finish. An unchanged read while it runs is inconclusive. After it exits, read back into a fresh directory to verify the change and preserved settings. If interrupted, check the saved state before retrying and avoid repeating an identical failed call without a reason. If the original is unavailable, request the recipe or checkpoint.
 
 ## Choose an operation
 

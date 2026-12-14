@@ -50,3 +50,5 @@ node tests/orientation/probe.mjs /path/to/disposable-workspace --build
 Without `--build` this checks orientation, the game schema, a producer response and the race vocabulary. With it the probe also creates and exports a game and verifies file sizes. The probe selects the tools itself. It measures CLI output bytes and whether the runtime exposes the nested ID explicitly. Neither is evidence of agent routing quality, inference tokens or playability. A retained older runtime may lack the improved guidance.
 
 For separate workspaces, command telemetry and prompts withheld from the skill, see [Study 11](decision-study.md).
+
+For paired saved-project edits and write auditing, see [Study 12](villages.md).
