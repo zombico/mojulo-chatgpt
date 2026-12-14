@@ -66,3 +66,17 @@ These checks establish reachable outcomes in the custom games. They leave human 
 The shared design is a finite set of delivery obligations. Each stop binds a reachable place, an eligible parcel and a receipt. An accepted hand-in consumes the parcel, marks that stop once, and updates progress. Completing the set before the deadline wins. The three designs vary independently in carrying capacity, route order and explicit versus proximity interaction. Reuse those choices without fixing the village, art direction or duration.
 
 For the next integration test, change a destination in the stored recipe and rebuild. Do the marker, route, hand-in and win condition all follow it? A new route is only reusable once the player can complete the changed game from the handoff. Keep a custom implementation when it contributes something new, and name the source that owns each behaviour.
+
+### Follow-up guidance after the trials
+
+The tested D–F instructions are pinned at 7d58e26. A subsequent revision asks the agent to compare the requested action against the actual quick goal and look up missing mechanics before writing a parallel implementation. We checked the lookup on the same core in a separate workspace. This revision has no fresh-agent result yet.
+
+From the trial workspace, for example, filter the listing before putting it in the conversation.
+
+```sh
+.mojulo-runtime/bin/mojulo-work call get_game_vocab --json '{"scope":"mechanic"}' > mechanics.json
+node -e 'console.log(require("./mechanics.json").cards.filter(c=>/deliver|errand/i.test(c.when)).map(c=>c.id))'
+.mojulo-runtime/bin/mojulo-work call get_game_vocab --json '{"id":"deliver"}'
+```
+
+The mechanic listing returned 15,204 bytes. The filter exposed three IDs, `cargo`, `deliver` and `task`. The same filter on the rail listing found `gameworld-qow` and `gameworld-folk`. The deliver card describes a terminal hand-in. This leaves a real composition question for a route with several stops in one level. Discovering a card does not demonstrate that it can implement the whole route.

@@ -43,6 +43,12 @@ Follow the installed version's guidance. If the route is unclear, read the routi
 
 Use `help <tool-or-pack>` for the selected schema and `call <tool> --json '<object>'` for its arguments. Open only the relevant vocabulary when needed. Avoid listing the entire catalog. Read required nested fields before calling. If a quick game needs a world ID, supply a short lowercase name inside its world settings. On a refusal, use the diagnostic and schema to correct the specific input. Check for partial writes before retrying. Never ask the person to debug a tool call.
 
+## Combining game systems
+
+Compare the proposed loop with the brief. What must the player do, where, and what changes on success or failure? If a quick goal leaves out a central action, check the installed game vocabulary before rebuilding it. Try `call get_game_vocab --json '{"scope":"mechanic"}'` for an action or scope `rail` for a world structure. Filter the returned cards locally by relevant verbs and synonyms, then read only promising IDs. Check when each rule ends the level.
+
+Keep working parts in the editable game. For custom behaviour, include the source and rebuild steps alongside the recipes. Say which parts survive recipe-only recovery. Test the requested interaction and its failure case when possible.
+
 ## Deliver and resume
 
 A proposal, a stored recipe and a playable export are different outcomes. For a game, export the built game ref. Verify requested files exist and hand back the actual files through Work with portable recipes and version metadata. Preserve startup warnings. Report command results separately from what you visually inspected and what the person has played or downloaded.
