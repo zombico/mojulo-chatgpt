@@ -21,7 +21,11 @@ def check(browser, path):
     page = browser.new_page(viewport=dict(width=800, height=500))
     try:
         page.goto(path.resolve().as_uri())
-        page.locator('button:visible').first.click()
+        play = page.get_by_role('button', name='play', exact=True)
+        (play if play.count() else page.locator('button:visible').first).click()
+        battle = page.get_by_role('button', name='start battle', exact=True)
+        if battle.count():
+            battle.click()
         frame = page.frames[-1]
         frame.wait_for_function('window.__mojCtrl?.world?.entities?.some(e=>e.pilotable)')
         frame.locator('canvas').first.click()

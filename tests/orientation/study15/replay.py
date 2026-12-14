@@ -17,7 +17,13 @@ stops = [m['at'][:2] for m in rules if m['kind']=='deliver']
 sources = [p['at'][:2] for m in rules if m['kind']=='collect' for p in m['pickups']]
 assert stops and sources, 'Expected pickups and deliveries'
 clock = next((m for m in rules if m['kind']=='clock'), {})
-seconds = (18-clock.get('start',8))*60/clock.get('rate',2)
+# Match the core clock's hour/rate fallbacks even for invalid authored values.
+start, rate = clock.get('start'), clock.get('rate')
+def number(value):
+    return type(value) in (int, float)
+start = start if number(start) and 0 <= start < 24 else 8
+rate = rate if number(rate) and 0 < rate <= 60 else 2
+seconds = (18-start)*60/rate
 assert 0 < seconds <= 600
 
 

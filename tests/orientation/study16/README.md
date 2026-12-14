@@ -45,3 +45,5 @@ and CLI output they actually need. Check whether a player can identify the
 pickup, recognize each destination from the street and understand dusk without
 reading the recipe. Leave the village design to the agent. A route pass alone
 cannot answer whether the game feels like a cozy summer adventure.
+
+[Read the three fresh-session results](trial.md).
