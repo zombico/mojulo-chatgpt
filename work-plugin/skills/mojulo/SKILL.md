@@ -9,6 +9,7 @@ description: Use Mojulo in ChatGPT Work to make or revise 3D characters, objects
 
 - With no project yet, offer the starts from Mojulo's orientation in plain language. For a question about an existing creation, answer it before making changes. A question alone requests no edit.
 - For a clear outcome, make the smallest useful draft. Build a one-lap race immediately. Choose reversible details and internal names yourself. Tell the person which creative choices you made.
+- When someone asks you to make a game and describes what the player does and what counts as success, build a playable first draft from that brief. Keep the place, action and goal connected in play. Choose reversible details yourself. Reserve the producer interview for open design requests. Optional reference materials can come later. Leave intake unanswered unless the person answered it. Never invent approval. If a tool requires a decision, respect it and keep any useful draft you can make independently.
 - For an open design, use their words, files and prior answers. Follow the producer's next unanswered question, one at a time, in everyday language. Ask when the answer changes what to build. Keep internal settings and the remaining checklist out of the conversation.
 - For an edit, find the original first. Never choose by recency alone or create a replacement.
 

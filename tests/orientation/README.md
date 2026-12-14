@@ -52,3 +52,5 @@ Without `--build` this checks orientation, the game schema, a producer response 
 For separate workspaces, command telemetry and prompts withheld from the skill, see [Study 11](decision-study.md).
 
 For paired saved-project edits and write auditing, see [Study 12](villages.md).
+
+For a one-turn game request and the difference between a playable submission and a recoverable recipe, see [Study 13](courier.md).
