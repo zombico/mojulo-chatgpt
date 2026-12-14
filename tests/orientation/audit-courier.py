@@ -25,7 +25,7 @@ def inspect(root):
     with sqlite3.connect(uri, uri=True) as db:
         manifests = [json.loads(raw) for (raw,) in db.execute(
             "SELECT manifest_json FROM sketches ORDER BY id")]
-    stages = sorted((data / "outcomes").glob("*/recipe/sk_*.json"))
+    stages = sorted(f for f in (data / "outcomes").glob("*/recipe/*.json") if f.name != "game.json")
     return {
         "sketches": len(manifests),
         "quick": [m["quick"]["goal"] for m in manifests if m.get("quick", {}).get("goal")],

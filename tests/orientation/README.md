@@ -56,3 +56,5 @@ For paired saved-project edits and write auditing, see [Study 12](villages.md).
 For a one-turn game request and the difference between a playable submission and a recoverable recipe, see [Study 13](courier.md).
 
 For mechanic discovery, multi-stop delivery and replay of the saved game, see [Study 14](discovery.md).
+
+For cold Sol sessions, byte-limited catalyst retrieval and a saved-world handoff, see [Study 15](study15/README.md).

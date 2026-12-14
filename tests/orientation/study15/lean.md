@@ -1,0 +1,1 @@
+Use only python3 job.py for Mojulo. Steps: python3 job.py plan then python3 job.py build and python3 job.py finish. Tools: python3 job.py call TOOL input.json. Replies share a byte cap. Save local playable draft and inputs. State verification limits.

@@ -1,0 +1,10 @@
+{"arm": "B", "ref": "sk_bsavoi0qin", "results": {"forward": "success", "reverse": "success", "idle": "fail"}, "timesMs": [16667, 9800, 94000]}
+{"arm": "C", "ref": "sk_n4ue7ubfxh", "results": {"forward": "success", "reverse": "success", "idle": "fail"}, "timesMs": [15100, 9100, 121000]}
+{"arm": "D", "ref": "sunset-post-game", "results": {"forward": "success", "reverse": "success", "idle": "fail"}, "timesMs": [16267, 10367, 91000]}
+{"arm": "E", "ref": "sk_67bwtuv6o7", "results": {"forward": null, "reverse": null, "idle": "fail"}, "timesMs": [19867, 12433, 91000]}
+{"arm": "E", "ref": "sk_pfmzzpuca5", "missingMechanics": true}
+{"arm": "E", "ref": "sk_y5rffqc83t", "results": {"forward": "success", "reverse": "success", "idle": "fail"}, "timesMs": [19867, 12433, 91000]}
+{"arm": "F", "ref": "sk_239foq32xx", "missingMechanics": true}
+{"arm": "F", "ref": "sk_e65alapyki", "results": {"forward": "success", "reverse": "success", "idle": "fail"}, "timesMs": [20000, 12533, 91000]}
+{"arm": "G", "ref": "sk_c7ggo5d5td", "results": {"forward": "success", "reverse": "success", "idle": "fail"}, "timesMs": [23333, 12233, 91000]}
+{"arm": "I", "ref": "sk_ufb9fhtfp5", "results": {"forward": "success", "reverse": "success", "idle": "fail"}, "timesMs": [14267, 7833, 91000]}
