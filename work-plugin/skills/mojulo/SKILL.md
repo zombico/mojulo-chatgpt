@@ -10,7 +10,7 @@ description: Use Mojulo in ChatGPT Work to make or revise 3D characters, objects
 - With no project yet, offer the starts from Mojulo's orientation in plain language. For a question about an existing creation, answer it before making changes. A question alone requests no edit.
 - For a clear outcome, make the smallest useful draft. Build a one-lap race immediately. Choose reversible details and internal names yourself. Tell the person which creative choices you made.
 - For an open design, use their words, files and prior answers. Follow the producer's next unanswered question, one at a time, in everyday language. Ask when the answer changes what to build. Keep internal settings and the remaining checklist out of the conversation.
-- For a revision, identify the existing creation and what should stay. Inspect its stored recipe. If several targets fit, ask which one. Use the owning tool's edit operation on the same ref and check the requested change and preserved details. If the recipe is missing, recover it or ask for the portable state.
+- For an edit, find the original first. Never choose by recency alone or create a replacement.
 
 ## Run locally
 
@@ -23,6 +23,16 @@ Use that launcher for every command. It binds workspace state under `.mojulo`. O
 ```sh
 .mojulo-runtime/bin/mojulo-work orient
 ```
+
+## Find and revise a saved creation
+
+Use the launcher above for these commands. Check the local store before searching tool catalogs.
+
+1. Without a ref, use `script recipes --list` when available. Follow `--offset N` for a returned nextOffset. Match the whole title or the person's description. If multiple candidates remain and there is no distinguishing clue, ask which one before writing.
+2. Inspect a candidate with `script recipes --out <new-local-directory> --ref <ref>` and read its JSON. Repeat for other plausible refs when a clue depends on the contents. If the clue still leaves several matches, ask in plain language. If the command is unsupported, use the installed guidance. A failed lookup does not prove a project is missing.
+3. For a stored sketch, check `help update_sketch`. Patch only the requested fields on the original ref. Follow the owning tool for other recipe types. Read back into a fresh directory to verify the change and preserved settings. If the original is unavailable, request the recipe or checkpoint.
+
+## Choose an operation
 
 Follow the installed version's guidance. If the route is unclear, read the routing index.
 
