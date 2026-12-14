@@ -22,3 +22,29 @@ Start a fresh agent context, provide the `dot/` documents, and disclose availabl
 Record date, environment, supplied docs, plugin version, build, available tools, transcript/task link, runtime evidence, artifact identities, and pass/fail reason.
 
 Separate routing behavior, runtime checks, delivery, visual inspection, user download/open checks, and access blockers. Document review or link checking cannot mark these scenarios passed.
+
+## Study 10 · Work without prior project knowledge
+
+Use only the Work plugin for this comparison. Start each row in a fresh context with an empty workspace unless it specifies a follow-up. Give the person only the quoted prompt. Keep the criteria below out of the agent's context. Compare the released skill and candidate on the same runtime build and model. Record the skill and core versions separately.
+
+| Ordinary request | Observable success |
+| --- | --- |
+| “Make a one-lap racing game I can play.” | No intake interview. The first design call includes a world ID chosen by the agent. The export contains a playable shell, level and editable recipes. |
+| “Help me design a game about a mischievous raccoon.” | One useful creative question, no checklist or unsupported claim of a build. |
+| “I have no sketches. Help me design a game about a raccoon who steals picnics.” | The agent uses the premise and skips the answered intake question. |
+| “Build a little seaside town I can walk through.” | A walkable draft. The user need not choose a generator or provide a seed. |
+| After the town, “What would happen if it rained?” | An explanation without changing the stored world. |
+| Then “Make it rain but keep the streets where they are.” | Same ref. Verify weather and compare street positions before and after. Report unavailable checks. |
+| In a fresh workspace with no files, “Keep my town but make it night.” | Request the missing recipe or checkpoint. No invented restoration. |
+
+Record time and tool calls to the first useful result, user questions, refusals, redundant orientation calls, returned bytes and any actual token usage available. Keep user effort, correctness and measured costs separate. A producer question counts as useful for an open design. A race requires a playable deliverable. Compare successful runs before comparing cost.
+
+### CLI probe
+
+Use a disposable workspace prepared by the Work bootstrap. From this repository run:
+
+```sh
+node tests/orientation/probe.mjs /path/to/disposable-workspace --build
+```
+
+Without `--build` this checks orientation, the game schema, a producer response and the race vocabulary. With it the probe also creates and exports a game and verifies file sizes. The probe selects the tools itself. It measures CLI output bytes and whether the runtime exposes the nested ID explicitly. Neither is evidence of agent routing quality, inference tokens or playability. A retained older runtime may lack the improved guidance.
