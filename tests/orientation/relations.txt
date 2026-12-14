@@ -1,0 +1,5 @@
+
+Game connections (get_game_vocab IDs, check the applicable schema):
+- collect or trade → inventory bag → cargo for condition, deliver for hand-in. deliver normally ends a level. With open:true the underlying mechanic consumes once without ending it. repeat:true permits re-use.
+- gameworld-qow connects errands across a map. gameworld-folk covers residents. shift includes vehicle routes.
+- clock tracks world time. Check mission for timed jobs and win-when for a counter threshold. A quick goal and a custom level accept different fields.

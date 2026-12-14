@@ -54,3 +54,5 @@ For separate workspaces, command telemetry and prompts withheld from the skill, 
 For paired saved-project edits and write auditing, see [Study 12](villages.md).
 
 For a one-turn game request and the difference between a playable submission and a recoverable recipe, see [Study 13](courier.md).
+
+For mechanic discovery, multi-stop delivery and replay of the saved game, see [Study 14](discovery.md).

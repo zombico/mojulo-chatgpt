@@ -20,7 +20,7 @@ for (const root of workspaces) {
     skillHash, count: calls.length, stdout: total('stdout'), stderr: total('stderr'),
     nonzero: calls.filter(c => c.status !== 0).length,
     firstExportCommandOk: first('call export_game'),
-    calls: calls.map(({ command, status, signal, stdout, stderr }) =>
-      ({ command, status, signal, stdout, stderr })),
+    calls: calls.map(({ command, status, signal, stdout, stderr, group, card, listed, queued }) =>
+      ({ command, status, signal, stdout, stderr, group, card, listed, queued })),
   }));
 }
