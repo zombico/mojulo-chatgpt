@@ -1,5 +1,7 @@
 # Architecture
 
+The [4.0 evaluation build](work-plugin/README.md) uses a pinned local kit and a separate candidate home. The registry policy below describes the production branch.
+
 ## Purpose
 
 `mojulo-chatgpt` is Mojulo's ChatGPT integration and orientation package. It does not fork, modify, or reimplement Mojulo.

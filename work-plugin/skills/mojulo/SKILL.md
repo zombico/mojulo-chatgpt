@@ -3,54 +3,27 @@ name: mojulo
 description: Build, edit and export deterministic 3D objects, walkable worlds and games by running Mojulo locally in ChatGPT Work. Use for procedural 3D modeling, cities, rooms, worlds, game levels, 3D-printable objects, or GLB, HTML, STL, 3MF and bundle exports.
 ---
 
-# Mojulo for ChatGPT Work
+# Mojulo 4.0 RC for Work
 
-Use the Work execution environment for Mojulo computation. Do not send geometry, renders or exports to a hosted Mojulo service.
+Use only the local evaluation kit `Mojulo-4.0.0-rc.3.f06b.1.zip`. The creator supplies the archive once per workspace. Use Node 24, npm and Python 3.12 in Linux x64 with glibc. Keep the normal runtime, home and all existing work intact.
 
-## Bootstrap
+## Start or resume
 
-1. Check whether `.mojulo-runtime/bin/mojulo-work` exists in the active writable workspace.
-2. If it does not, run the packaged `scripts/bootstrap.sh` from this skill with the active workspace path as its first argument.
-3. On first bootstrap, resolve `mojulo@latest` from npm and install that exact release. Reuse an existing workspace runtime without checking for updates. Report the actual version; `.mojulo-runtime/mojulo-version.json` records its selection. Future npm releases, including major versions, apply to new workspaces.
-4. Use the generated workspace-local launcher for every Mojulo command. It sets `MOJULO_HOME` to `.mojulo` in the active workspace.
-5. If Node is missing or older than 22.14, stop and report the runtime requirement rather than modifying the system globally.
+Run the packaged `scripts/candidate.sh` with Bash. Pass the absolute workspace directory first and the absolute kit ZIP path on first use. The script verifies the archive, installs the bundled packages offline and returns the launcher location. On later visits pass just the workspace. If a prerequisite or the kit is missing, explain which one. Never substitute npm latest, run the production bootstrap, upgrade an existing runtime or silently reset work.
 
-## Operate Mojulo
-
-Start each new Mojulo task with:
+From that workspace use these launchers throughout the task.
 
 ```sh
-.mojulo-runtime/bin/mojulo-work orient
+bin="$PWD/.mojulo-rc/4.0.0-rc.3.f06b.1/bin"
+"$bin/mojulo-work" --version
+"$bin/mojulo-world" --version
+"$bin/mojulo-work" orient
 ```
 
-Then use the CLI's own routing and schemas:
+Both versions must be 4.0.0-rc.3.f06b.1. The two commands share only this candidate's workspace state. The host is ChatGPT Work.
 
-- `.mojulo-runtime/bin/mojulo-work tools`
-- `.mojulo-runtime/bin/mojulo-work packs`
-- `.mojulo-runtime/bin/mojulo-work help <tool-or-pack>`
-- `.mojulo-runtime/bin/mojulo-work call <tool> --json '<object>'`
-- `.mojulo-runtime/bin/mojulo-work <pack> <tool> --json '<object>'`
+## Create or continue
 
-Follow Mojulo's returned orientation/routing rather than inventing tool arguments. Pull detailed help only for the tool you need.
+Follow the installed orientation. For an existing design use `"$bin/mojulo-work" script recipes --list` then `--show REF`. For ongoing play use `"$bin/mojulo-work" call prime_world --json '{"op":"list"}'`. Check runtime availability, inspect the relevant save, and respect its tick and revision. Keep the original ref and preserve earlier decisions. Ask the creator if the choice between plausible projects or changes matters.
 
-When editing an existing artifact, preserve its returned ref and mutate the same stored recipe instead of silently minting a replacement.
-
-## Artifacts
-
-Mojulo state belongs to the Work workspace under `.mojulo`. Keep recipes, refs, checkpoints and exports there unless Mojulo returns another workspace-local path.
-
-When Mojulo produces a file, use ChatGPT Work's normal file/artifact handoff to give that actual file to the user. Do not upload the artifact to a Mojulo-operated service merely to hand it back.
-
-## Recovery and fresh-workspace checks
-
-For recovery tests, export/save the recipe or checkpoint as directed by Mojulo. In a genuinely fresh Work workspace, bootstrap Mojulo again, restore the portable state, and compare hashes when the task requires deterministic verification.
-
-## Failure behavior
-
-Never claim an export, restore, render or deterministic match unless the corresponding Mojulo command completed successfully and the output exists. Preserve startup warnings and distinguish runtime checks from visual/download checks that require the user.
-
-## Upgrade and recovery
-
-Only when the user asks to upgrade an existing workspace, export its portable recipes/checkpoints first, then run `bash scripts/bootstrap.sh <workspace> --upgrade` using this skill's packaged script. This resolves npm latest again; do not upgrade during ordinary edits.
-
-For recovery that must reproduce a prior result, use `bash scripts/bootstrap.sh <workspace> --version X.Y.Z` with the exact version recorded in the source workspace's provenance. Do not invent a version or replace a working runtime silently. Carry the version record with exported recipes/checkpoints. If npm is unavailable, report the failure; a working existing runtime can still be reused without a registry lookup. Never claim that this establishes persistence across Work tasks.
+Use `"$bin/mojulo-work" help TOOL` and `"$bin/mojulo-work" call TOOL --json @args.json` as needed. Verify the file contents and requested change before reporting success. Deliver the actual file through Work with the matching recipe or checkpoint, ref and version. Use `"$bin/mojulo-world" --studio NAME export FILE.html` for portable play progress. Keep unrelated projects, private backups and runtime caches out of the handoff. Report any warnings and distinguish a finished export from a visual check.

@@ -22,24 +22,9 @@ Our integration design gives that agent Mojulo orientation and portable task con
 
 The Markdown files in `dot/` are instructions to read or provide to an agent. They are not an automatically installed Dot API, runtime, or configuration format. Dot notes support continuity; recipes and checkpoints carry recoverable scene state.
 
-## Run artifact work locally
+## Evaluate the 4.0 candidate
 
-The plugin root is `work-plugin/`. It remains a skills-only package with no MCP configuration or hosted Mojulo compute requirement.
-
-With the plugin installed, ask:
-
-> Use Mojulo to build a small procedural city with seed 91. Export its GLB and recipe, retain the returned ref, and report startup warnings.
-
-For a manual checkout, from the repository root:
-
-```sh
-bash work-plugin/skills/mojulo/scripts/bootstrap.sh "$PWD"
-.mojulo-runtime/bin/mojulo-work orient
-```
-
-Bootstrap requires Node >=22.14 and npm, resolves npm `mojulo@latest` once for a new workspace, retains that exact version for reuse, and creates workspace-local runtime and state. Follow the CLI's orientation, routing, and tool schemas before issuing operations. Top-level Google bridge dependencies are not needed for this path.
-
-For iteration, edit the same ref. Return actual exports together with portable state for continuation in another workspace.
+Follow the [Work candidate setup](work-plugin/README.md). This branch uses the separate F06B ZIP in an isolated workspace. The normal npm selection rules in the architecture notes apply to the production package only.
 
 ## Other integration surfaces
 

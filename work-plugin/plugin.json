@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "mojulo-work",
-  "version": "0.3.1",
-  "description": "Build, edit and export deterministic 3D artifacts with Mojulo running locally in supported ChatGPT Work and Codex execution environments.",
+  "version": "4.0.0-rc.3.f06b.1",
+  "description": "Evaluate Mojulo 4.0 in a local Work workspace. Build and revise 3D models, interactive exhibits, games and saved worlds with the separate F06B kit.",
   "author": {
     "name": "Franz Ombico",
     "url": "https://mojulo.ai"
@@ -21,9 +21,9 @@
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "Mojulo",
-        "shortDescription": "Procedural 3D with Mojulo",
-        "longDescription": "Build, edit and export deterministic 3D objects, scenes, worlds and games with Mojulo running locally in supported ChatGPT Work and Codex execution environments. Mojulo keeps procedural recipes and refs in the active workspace so existing artifacts can be edited in place and portable state can be used for continuation. Requires Node.js 22.14+ and npm access. This skills-only plugin does not require or send geometry to a hosted Mojulo execution service. New workspaces install the current npm latest release of Mojulo and retain that exact version for subsequent work; upgrades are explicit.",
+        "displayName": "Mojulo 4.0 RC",
+        "shortDescription": "Local 3D studio · F06B evaluation",
+        "longDescription": "Make a walkable courtyard, revise its lighting, and return with the same project. Keep editable recipes alongside your exports. This evaluation needs the matching local F06B kit, Node 24, npm and Python 3.12 on Linux x64 with glibc. The candidate uses separate workspace storage and keeps the installed release intact.",
         "developerName": "Franz Ombico",
         "category": "Developer Tools",
         "capabilities": [
@@ -33,9 +33,9 @@
           "local execution"
         ],
         "defaultPrompt": [
-          "Build a procedural city with Mojulo",
-          "Create a 3D model with Mojulo",
-          "Edit my Mojulo model and export a GLB"
+          "Build a walkable courtyard with a lamp and three steps.",
+          "Move the lamp and keep all three steps visible.",
+          "Make an editable 3D model and export it for Blender."
         ],
         "websiteURL": "https://mojulo.ai",
         "logo": "./assets/logo.svg",

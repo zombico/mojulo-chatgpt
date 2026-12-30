@@ -3,3 +3,6 @@ node_modules/
 data/
 .DS_Store
 *.log
+
+.mojulo-rc/
+Mojulo-4.0.0-rc.*.zip
